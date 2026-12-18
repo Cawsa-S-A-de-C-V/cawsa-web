@@ -1,0 +1,77 @@
+:root{color-scheme:light dark;--g:#3e9d15;--g2:#2f7a10;--dark:#1d231b;--ink:light-dark(#1d231b,#eef1ec);--bg:light-dark(#ffffff,#141813);--soft:light-dark(#eef3ea,#1d241b);--line:light-dark(#d8e0d2,#2c3529);--mute:light-dark(#4d5a48,#aab5a4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(32px,5vw,52px);font-weight:800}h2{font-size:clamp(26px,3.4vw,38px);font-weight:800}h3{font-size:20px;font-weight:700}
+a{color:var(--g)}img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;background:var(--g);color:#fff;font-weight:700;text-decoration:none;font-family:Montserrat,sans-serif;font-size:15px}
+.btn:hover{background:var(--g2)}.btn.ghost{background:transparent;border:2px solid #fff}
+:focus-visible{outline:3px solid #f6b800;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:#1d231b;color:#fff}
+header .wrap{display:flex;align-items:center;gap:18px;min-height:68px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:800 17px Montserrat,sans-serif;letter-spacing:.02em}
+.brand img{width:42px;height:42px;background:#fff;border-radius:50%;padding:3px}
+nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+nav a{color:#dfe6da;text-decoration:none;font:600 14px Montserrat,sans-serif;padding:10px 12px;border-radius:8px}
+nav a:hover,nav a[aria-current]{color:#fff;background:#2e382b}
+.lang{display:flex;border:1px solid #4a5745;border-radius:999px;overflow:hidden}
+.lang a{color:#dfe6da;text-decoration:none;font:700 13px Montserrat,sans-serif;padding:8px 12px}
+.lang a[aria-current]{background:var(--g);color:#fff}
+@media(max-width:760px){nav{order:3;width:100%;margin:0 0 8px;justify-content:space-between}nav a{padding:8px 6px;font-size:13px}.lang{margin-left:auto}}
+
+/* hero */
+.hero{position:relative;color:#fff;background:#1d231b center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,24,16,.92) 0%,rgba(18,24,16,.7) 50%,rgba(18,24,16,.25) 100%)}
+.hero .wrap{position:relative;padding:clamp(70px,11vw,140px) 20px}
+.hero p{font-size:clamp(17px,2vw,21px);max-width:38em;color:#e4ebe0}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+
+/* sections */
+section{padding:clamp(56px,8vw,96px) 0}
+section.soft{background:var(--soft)}
+section.darkband{background:#1d231b;color:#eef1ec}
+.lead{font-size:19px;color:var(--mute);max-width:46em}
+.darkband .lead{color:#c9d3c3}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(28px,5vw,64px);align-items:center}
+.two img{border-radius:14px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-top:34px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card div{padding:22px}
+.card ul{padding-left:1.1em;margin:.4em 0 0;color:var(--mute)}
+.card li{margin:.25em 0}
+.tag{display:inline-block;font:700 12px Montserrat,sans-serif;color:var(--g);margin-bottom:8px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:22px;margin-top:30px;counter-reset:s}
+.steps div{border-top:4px solid var(--g);padding-top:16px}
+.steps b{font:800 40px Montserrat,sans-serif;color:var(--g);display:block;line-height:1}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:22px}
+.facts div b{display:block;font:800 clamp(34px,4vw,46px) Montserrat,sans-serif;color:#7fd34f;line-height:1.1}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:22px;margin-top:30px}
+blockquote{margin:0;background:var(--bg);border-left:5px solid var(--g);border-radius:0 14px 14px 0;padding:24px 26px}
+blockquote p{margin:0 0 12px}blockquote cite{font:700 15px Montserrat,sans-serif;font-style:normal}
+
+/* permits */
+.permits{display:grid;gap:16px;margin-top:30px}
+.permit{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:20px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.permit .who{font:800 22px Montserrat,sans-serif;color:var(--g)}
+.permit .who small{display:block;font:600 13px "Noto Sans",sans-serif;color:var(--mute);margin-top:4px}
+@media(max-width:640px){.permit{grid-template-columns:1fr;gap:6px}}
+
+/* contact */
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:30px}
+.contact a,.contact div{display:block;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px;text-decoration:none;color:var(--ink)}
+.contact b{display:block;font:700 13px Montserrat,sans-serif;color:var(--g);margin-bottom:6px}
+.contact span{font-size:19px;font-weight:600;overflow-wrap:anywhere}
+
+/* footer */
+footer{background:#121610;color:#b9c4b3;padding:44px 0 30px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:26px}
+footer a{color:#dfe6da;text-decoration:none}footer b{color:#fff;font-family:Montserrat,sans-serif;display:block;margin-bottom:8px}
+footer p{margin:.3em 0}.legal{grid-column:1/-1;border-top:1px solid #2a3327;padding-top:18px;font-size:13px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:20;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.wa svg{width:30px;height:30px;fill:#fff}
