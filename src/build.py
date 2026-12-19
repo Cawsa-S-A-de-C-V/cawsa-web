@@ -42,14 +42,14 @@ def page(lang, T, key):
 <meta name="claude:search" content="Company website for CAWSA S.A. de C.V., a special and hazardous waste treatment plant in Tabasco, Mexico. Visitors read about its services, permits, wastewater treatment and contact details, in Spanish or English. Dark green and charcoal corporate site with photo banners.">
 <meta name="description" content="{e(T["desc"][key])}">
 <link rel="alternate" hreflang="es" href="{es_href}"><link rel="alternate" hreflang="en" href="{en_href}">
-<link rel="icon" href="{root}img/icon-32.png"><link rel="apple-touch-icon" href="{root}img/icon-180.png">
+<link rel="icon" href="{root}img/favicon.ico" sizes="48x48"><link rel="icon" href="{root}img/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="{root}img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{root}style.css">
 </head>
 <body>
 <header><div class="wrap">
-<a class="brand" href="{T["slug"]["home"]}"><img src="{root}img/logo-blanco.png" alt="">CAWSA</a>
+<a class="brand" href="{T["slug"]["home"]}"><img src="{root}img/logo.svg" alt="" width="110" height="110">CAWSA</a>
 <nav aria-label="{e(T["navlabel"])}">{nav}</nav>
 {sw}
 </div></header>
