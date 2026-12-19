@@ -49,7 +49,7 @@ def page(lang, T, key):
 </head>
 <body>
 <header><div class="wrap">
-<a class="brand" href="{T["slug"]["home"]}"><img src="{root}img/logo.svg" alt="" width="110" height="110">CAWSA</a>
+<a class="brand" href="{T["slug"]["home"]}"><img src="{root}img/logo.svg" alt="" width="76" height="76">CAWSA</a>
 <nav aria-label="{e(T["navlabel"])}">{nav}</nav>
 {sw}
 </div></header>
