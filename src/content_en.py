@@ -25,7 +25,7 @@ def home(r):
 <span class="tag">ASEA authorisation</span><h3>Conditioning and final disposal of special-handling waste</h3>
 <ul><li>Water-based drilling muds and cuttings</li><li>Oil-based drilling muds and cuttings</li></ul></div></div>
 <div class="card"><img src="{r}img/pipa-descarga.jpg" alt="Tanker discharging waste at the plant"><div>
-<span class="tag">Bienestar authorisation</span><h3>Treatment of special-handling waste</h3>
+<span class="tag">State authorisation</span><h3>Treatment of special-handling waste</h3>
 <ul><li>Bentonite muds</li><li>Oily water (outside the hydrocarbons sector)</li><li>Water in contact with bentonite waste</li><li>Non-hazardous industrial wastewater</li><li>Water from hydrostatic testing</li></ul></div></div>
 <div class="card"><img src="{r}img/operador.jpg" alt="Operator in protective equipment at the plant"><div>
 <span class="tag">ASEA authorisation</span><h3>Treatment of hazardous waste</h3>
